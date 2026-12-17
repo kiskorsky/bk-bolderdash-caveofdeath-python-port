@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+hiscore.json
+# the original game file and anything extracted from it are not ours to redistribute
+*.bin
+*.BIN
+data/
+tiles.png
+levels*.png
+.venv/
